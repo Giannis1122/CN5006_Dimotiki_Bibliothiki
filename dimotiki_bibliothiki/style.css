@@ -1,0 +1,399 @@
+* { 
+    margin: 0;
+    padding: 0;
+}
+
+
+:root {
+    --primary: #05070f;
+    --primary-hover: #737479;
+    --bg: #f8fafc;
+    --text: #1e293b;
+    --border: #cbd5e1;
+    --danger: #dc2626;
+    --success: #16a34a;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main:has(.form-wrapper) {
+    background-color: #1e293b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+main { 
+    flex: 1; 
+}
+
+.container { 
+    width: 92%; 
+    max-width: 1140px; 
+    margin: 0 auto; 
+}
+
+/* Navbar */
+.navbar { 
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color:black;
+    padding: 20px 0; 
+
+}
+
+.nav-container { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    flex-wrap: wrap
+}
+
+.logo { 
+    color: #fff; 
+    text-decoration: none; 
+    font-size: 1.25rem; 
+    font-weight: bold; 
+}
+
+.nav-links { 
+    display: flex;
+     gap: 0.5rem;
+     align-items: center; 
+    }
+
+.nav-links a { 
+    color: white;
+    text-decoration: none; 
+    padding: 0.6rem 1.2rem;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+.nav-links a.nav-register-btn { 
+    background-color: white;
+    color: black; 
+    font-weight: 600;
+    border-color: white;
+    transition: background-color 0.3s ease, transform 0.3s ease; 
+}
+
+.nav-links a.nav-register-btn:hover { 
+    background-color: darkgrey; 
+    transform: translateY(-2px); 
+}
+
+
+.menu-toggle { 
+    display: none; 
+    background: none; 
+    border: none; 
+    color: #fff; 
+    font-size: 1.5rem; 
+    cursor: pointer; 
+}
+
+/* Buttons */
+.btn { 
+
+    display: inline-block; 
+    color: #fff; 
+    padding: 0.6rem 1.2rem;
+    border-radius: 6px; 
+    text-decoration: none; 
+    border: 1px solid var(--primary);
+    cursor: pointer; 
+    font-size: 1rem;
+}
+
+.btn:hover { 
+
+    background-color:darkgrey;
+}
+
+.btn[href*="dashboard.php"] {
+    color: #000;
+}
+
+.btn[href*="dashboard.php"]:hover {
+    color: #000;
+}
+
+.form-wrapper button.btn {
+    color: #000;
+    margin-top: 1rem;
+}
+
+.btn-outline { 
+
+    display: inline-block; 
+    border: 1px solid #fff; 
+    color: white;
+    padding: 0.5rem 1rem; 
+    border-radius: 6px; 
+    text-decoration: none; 
+
+}
+.hero .btn-outline { 
+
+    border-color: black;
+    color: white;
+}
+
+.w-100 {
+    width: 100%; 
+}
+
+
+.hero { 
+    background: #404041; 
+    padding: 3rem 0; 
+}
+
+.hero-text h1 {
+    margin-bottom: 1.5rem;
+}
+
+.hero-text p {
+    line-height: 1.6;
+}
+
+.hero-grid { 
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: center;
+
+}
+
+.hero-image img {
+
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1); 
+}
+
+.hero-actions { 
+    margin-top: 1.5rem;
+    display: flex;
+    gap: 1rem; 
+}
+
+.info-section, .map-section {
+    padding: 4rem 0;
+}
+
+.info-section h2, .map-section h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.cards-grid { 
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem; 
+    margin-top: 1rem; 
+}
+.card { 
+    text-align: center;
+    background: #fff;
+    padding: 1.5rem; 
+    border-radius: 8px; 
+    border: 1px solid black;
+}
+
+.card h3 { 
+    margin-bottom: 0.5rem; 
+}
+
+#libraryMap { 
+    position: relative;
+    z-index: 0;
+    height: 350px; 
+    width: 100%; 
+    border-radius: 8px; 
+    margin-top: 1rem; 
+    border: 1px solid var(--border); 
+}
+
+
+.form-wrapper { 
+    max-width: 480px; 
+    background: white;
+    padding: 2rem; 
+    margin: 2.5rem auto; 
+    border-radius: 8px; 
+    border: 2px solid black;
+    box-shadow: 0 8px 24px rgba(90, 8, 8, 0.12);
+}
+
+.form-wrapper h2 { 
+    text-align: center; 
+    margin-bottom: 1.5rem; 
+}
+
+.form-group { 
+    margin-bottom: 1.5rem; 
+}
+
+.form-group label { 
+    display: block; 
+    margin-bottom: 0.3rem; 
+    font-weight: 600; 
+}
+
+.form-group input, .form-group select { 
+    width: 100%; 
+    padding: 0.6rem; 
+    border: 1px solid var(--border); 
+    border-radius: 6px; 
+    font-size: 1rem; 
+}
+.error-msg { 
+    color: var(--danger); 
+    font-size: 0.85rem; 
+    display: block; 
+    margin-top: 0.2rem; 
+}
+
+/* Alerts */
+.alert { 
+    padding: 1rem; 
+    border-radius: 6px; 
+    margin-bottom: 1rem; 
+}
+.alert-danger { 
+    background: #fee2e2; 
+    color: var(--danger); 
+    border: 1px solid #fca5a5; 
+}
+.alert-success { 
+    background: #dcfce7; 
+    color: var(--success); 
+    border: 1px solid #86efac; 
+}
+
+/* Dashboard */
+.dashboard-layout { 
+    display: grid; 
+    grid-template-columns: 250px 1fr; 
+    gap: 2rem; 
+    padding: 2rem 0;
+    margin: 2rem auto; 
+}
+
+.dashboard-layout h2 { 
+    text-align: center;
+    margin-bottom: 1.5rem; 
+}
+
+.dashboard-layout p {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.sidebar { 
+    background: #fff; 
+    padding: 1.5rem; 
+    border-radius: 8px; 
+    border: 1px solid var(--border); 
+}
+
+.sidebar-menu { 
+    list-style: none; 
+    margin-top: 1rem;
+}
+
+.sidebar-menu li { 
+    margin-bottom: 0.5rem;
+}
+
+.sidebar-menu a { 
+    display: block; 
+    padding: 0.6rem; 
+    text-decoration: none; 
+    color: var(--text); 
+    border-radius: 6px; 
+}
+.sidebar-menu a:hover, .sidebar-menu a.active { 
+    background: #e0e7ff; 
+    color: var(--primary); 
+    font-weight: 600; 
+}
+.mt-3 { 
+    margin-top: 1rem; 
+    padding: 0.6rem;
+}
+
+.mt-4 { 
+    margin-top: 1.5rem; 
+    padding: 0.6rem;
+}
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 1rem;
+}
+
+
+.data-table {
+    width: 100%;
+    min-width: 640px;
+    border-collapse: collapse;
+    background: #fff;
+}
+
+.data-table th,.data-table td {
+    padding: 0.75rem;
+    border: 1px solid var(--border);
+    text-align: left;
+}
+
+.data-table th {
+    background: #f1f5f9;
+}
+
+.empty-state {
+    margin-top: 1rem;
+}
+
+.footer {
+    position: relative;
+    z-index: 1;
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+    margin-top: auto;
+    width: 100%;
+}
+
+
+@media (max-width: 768px) {
+    .menu-toggle { 
+        display: block; 
+    }
+
+    .nav-links { 
+        display: none; 
+        width: 100%; 
+        flex-direction: column; 
+        padding-top: 1rem; 
+    }
+
+    .nav-links.active { 
+        display: flex; 
+    }
+
+    .hero-grid, .cards-grid, .dashboard-layout { 
+        grid-template-columns: 1fr; 
+    }
+}
